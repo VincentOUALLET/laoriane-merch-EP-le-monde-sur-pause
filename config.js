@@ -10,7 +10,8 @@ const config = {
     "cd": "CD",
     "carnet": "Carnet",
     "aquarelles": "Aquarelles",
-    "bougies": "Bougies"
+    "bougies": "Bougies",
+    "musique": "Ma musique"
   },
   "cart": {
     "title": "Panier",
@@ -188,6 +189,35 @@ Tailles au choix : petite (type pot de yaourt), grande (type pot de confiture)`,
       },
       "selectionType": "radio",
       "addToCartText": "Ajouter au panier"
+    },
+    "social": {
+      "id": "social",
+      "title": "Ma musique",
+      "description": "Retrouvez ma musique sur les plateformes de streaming et les réseaux sociaux :",
+      "componentType": "socialLinks",
+      "inCarousel": false,
+      "links": [
+        {
+          "name": "Spotify",
+          "url": "https://open.spotify.com/intl-fr/artist/34mIE3BYJvyqIXOM1Sdxz0",
+          "icon": "spotify"
+        },
+        {
+          "name": "Deezer",
+          "url": "https://www.deezer.com/fr/artist/183157457",
+          "icon": "deezer"
+        },
+        {
+          "name": "Instagram",
+          "url": "https://www.instagram.com/laoriane.musique/",
+          "icon": "instagram"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/channel/UCfId9-TRBM6SD8VfmbDZKiQ",
+          "icon": "youtube"
+        }
+      ]
     }
   },
   "emailjs": {

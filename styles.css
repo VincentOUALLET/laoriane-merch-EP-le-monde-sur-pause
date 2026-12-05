@@ -872,11 +872,87 @@ img:not(.lightbox-img):hover {
 	background-color: var(--secondary-color);
 }
 
-/* <div class="image-wrapper badge-relative" style="
-    background-image: url(&quot;/PHOTOS\ MERCH\ EP/bougie\ grande.jpg&quot;);
-    height: 400px;
-    background-size: 140%;
-    background-repeat: no-repeat;
-    background-position: center;
-    width: 300px;
-"><span class="quantity-badge" style="display: none;">0</span></div> */
+/* Social links section */
+.social-links {
+  text-align: center;
+}
+
+.social-links p {
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+}
+
+.social-links-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 16px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: transform var(--transition), box-shadow var(--transition);
+  color: white;
+}
+
+.social-link-icon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.social-link-label {
+  white-space: nowrap;
+}
+
+.social-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.social-link-deezer,
+.social-link-instagram,
+.social-link-youtube,
+.social-link-spotify
+{
+  background-color: var(--secondary-color);
+  transition: background-color var(--transition), transform var(--transition), box-shadow var(--transition);
+}
+.social-link-spotify:hover {
+  background-color: #1DB954;
+}
+
+.social-link-deezer:hover {
+  background-color: var(--primary-color);
+}
+
+.social-link-instagram:hover {
+  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+}
+
+.social-link-youtube:hover {
+		background-color: #ff3333;
+		background-color: #FF0000;
+}
+
+/* Responsive for social links */
+@media (max-width: 768px) {
+  .social-links-grid {
+    grid-template-columns: 1fr;
+    max-width: 300px;
+  }
+
+  .social-link {
+    width: 100%;
+    padding: 14px 20px;
+  }
+}
